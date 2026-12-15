@@ -215,6 +215,16 @@
                                         {{ member.firstname }} {{ member.lastname }}
                                     </h3>
 
+                                    {% if member.bio %}
+                                        <button
+                                            class="team-bio-open"
+                                            type="button"
+                                            data-member-modal="team-bio-{{ member.id }}"
+                                            aria-haspopup="dialog"
+                                            tabindex="-1"
+                                        >Read bio</button>
+                                    {% endif %}
+
                                 </div>
 
                             </article>
